@@ -47,7 +47,7 @@
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/sonicviz.git
+    git clone https://github.com/KunmyonChoi/sonicviz.git
     cd sonicviz
     ```
 
