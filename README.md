@@ -2,6 +2,10 @@
 
 **SonicViz** is a real-time, high-fidelity Audio Frequency Analyzer and Spectrogram Visualizer built with React and the Web Audio API. It is designed to provide professional-grade visualization in a beautiful, modern interactive interface.
 
+<a href="https://www.netlify.com">
+  <img src="https://www.netlify.com/v3/img/components/netlify-color-accent.svg" alt="Deploys by Netlify" />
+</a>
+
 ![SonicViz Banner](public/screenshots/banner.png)
 
 ## 🚀 Features
